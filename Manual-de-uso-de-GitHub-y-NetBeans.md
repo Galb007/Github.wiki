@@ -31,3 +31,13 @@ NetBeans desde su versión 7.01 incorpora un plugin para tratar con los reposito
 * **Verde** Indica que las líneas se han agregado desde la revisión anterior.
 * **Red** Indica que las líneas han sido eliminados desde la revisión anterior.
 
+Comandos a usar para aplicar cambios
+
+Existen 4 comandos fundamentales que son los que usaremos mas a menudo:
+Commit: Guarda una nueva versión de nuestra copia local la cual podemos etiquetar con el cambio realizado
+Push: Nos permite subir nuestra copia local tras un commit a nuestro repositorio. Si quisiéramos subir al repositorio de Quesada, bastaría con cambiar al repositorio donde subimos por el suyo.
+Pull: Nos permite obtener cambios de los repositorios del resto de desarrolladores. Para ello basta con decir de que repositorio queremos obtener los datos. Es posible que usando el pull, si tenemos cambios que no aparecen en la versión de la que descargamos, al realizar el merge de ambos repositorios surgan conflictos, los cuales deberemos resolver a mano.
+Add: Cuando creemos un fichero nuevo y queramos subirlo al repositorio, bastara con usar add sobre el archivo que queramos subir.
+Existen muchos mas comandos que permiten observar cambios en los archivos, nomenclaturas, etc. Si queremos ver la relación con NetBeans podemos visitar esta web: http://netbeans.org/kb/docs/ide/git.html Por ultimo, aquí podemos ver los comandos mas usados:
+
+Git Cheat Sheet
